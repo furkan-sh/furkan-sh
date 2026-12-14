@@ -19,7 +19,7 @@ I'm a developer and aspiring indie maker building AI-powered workflows, automati
 ---
 
 #### 📌 Featured Projects
-* `focus-cockpit` — *(In Progress)* Minimalist browser-based Pomodoro & ambient focus workspace
+* `focus-cockpit` — *(* [`focus-cockpit`](https://github.com/furkan-sh/focus-cockpit) — Minimalist browser-based Pomodoro & ambient focus workspace ([Live Demo](https://furkan-sh.github.io/focus-cockpit/)))* Minimalist browser-based Pomodoro & ambient focus workspace
 * `smart-organizer` — *(In Progress)* Automated directory categorization and cleanup utility
 * `fps-toolkit` — *(In Progress)* Cross-game sensitivity converter and reaction time benchmark
 
