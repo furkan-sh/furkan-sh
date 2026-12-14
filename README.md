@@ -19,9 +19,9 @@ I'm a developer and aspiring indie maker building AI-powered workflows, automati
 ---
 
 #### 📌 Featured Projects
-* `focus-cockpit` — *(* [`focus-cockpit`](https://github.com/furkan-sh/focus-cockpit) — Minimalist browser-based Pomodoro & ambient focus workspace ([Live Demo](https://furkan-sh.github.io/focus-cockpit/)))* Minimalist browser-based Pomodoro & ambient focus workspace
-* `smart-organizer` — *(furkan-sh.github.io/fps-toolkit)* Automated directory categorization and cleanup utility
-* `fps-toolkit` — *(In Progress)* Cross-game sensitivity converter and reaction time benchmark
+* [`focus-cockpit`](https://github.com/furkan-sh/focus-cockpit) — Minimalist browser-based Pomodoro & procedural ambient focus workspace ([Live Demo](https://furkan-sh.github.io/focus-cockpit/))
+* [`fps-toolkit`](https://github.com/furkan-sh/fps-toolkit) — Cross-game sensitivity converter, reaction time benchmark, and live crosshair lab ([Live Demo](https://furkan-sh.github.io/fps-toolkit/))
+* [`smart-organizer`](https://github.com/furkan-sh/smart-organizer) — Zero-dependency Python desktop utility for safe directory sorting with one-click undo
 
 ---
 
